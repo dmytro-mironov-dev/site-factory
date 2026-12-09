@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-label="moni – monogram e">
+  <title>moni – monogram e</title>
+  <rect x="2" y="2" width="516" height="136" rx="68" fill="#1f1a1c" stroke="#e8d2cd" stroke-width="2"/>
+  <circle cx="70" cy="70" r="46" fill="#c42727"/>
+  <text x="70" y="94" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-style="italic" font-size="78" font-weight="600" fill="#ffffff" text-anchor="middle">e</text>
+  <text x="140" y="82" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="58" font-weight="500" fill="#fffaf8" letter-spacing="2">moni<tspan fill="#ff8a8a" font-style="italic">.eu</tspan></text>
+  <text x="142" y="108" font-family="'Source Sans 3', Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#e8d2cd" letter-spacing="4">BIELIZNA DLA CIEBIE</text>
+</svg>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Zamówienie | MONI – bielizna damska</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="topbar"><span>Darmowa dostawa od 190 zł</span><span>21 dni na zwrot</span><span>Odbiór możliwy w sklepie stacjonarnym we Wrocławiu</span></div>
+<header class="site-header">
+  <div class="wrap hdr">
+    <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <a class="brand" href="index.html"><img src="assets/logo/logo-refresh.svg" alt="e-moni.eu – bielizna dla Ciebie" width="171" height="46"></a>
+    <nav id="nav" class="nav" aria-label="Główna nawigacja">
+      <a href="category.html">Biustonosze</a>
+      <a href="index.html#kolekcje">Kolekcje</a>
+      <a href="index.html#o-sklepie">O sklepie</a>
+      <a href="contact.html">Kontakt</a>
+    </nav>
+    <div class="hdr-actions">
+      <a class="hdr-phone" href="tel:+48713670802" aria-label="Zadzwoń: 71 367 08 02"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>71 367 08 02</span></a>
+      <button class="icon-btn search-toggle" type="button" aria-label="Szukaj" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="Koszyk"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-count" data-cart-count data-n="0">0</span></a>
+    </div>
+  </div>
+  <div class="search-bar" hidden><div class="wrap"><form action="category.html" method="get" role="search"><label class="sr" for="q">Szukaj produktów</label><input id="q" type="search" name="q" placeholder="Szukaj produktów, np. Selma, Essentials…"><button class="btn" type="submit">Szukaj</button></form></div></div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Okruszki"><ol><li><a href="index.html">Strona główna</a></li><li><a href="cart.html">Koszyk</a></li><li aria-current="page">Zamówienie</li></ol></nav>
+      <h1>Zamówienie</h1>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="notice" id="preview-note" style="margin-top:24px"><b>Podgląd projektu:</b> to prezentacja kasy – żadne dane nie są nigdzie wysyłane ani zapisywane.</p>
+    <p class="notice" id="demo-note" hidden>Twój koszyk jest pusty, więc pokazujemy dwa przykładowe produkty.</p>    <div class="cart-layout" style="padding-top:8px">
+      <form id="checkout-form" novalidate>
+        <section class="step" style="padding:var(--s6)" aria-labelledby="s1">
+          <h2 id="s1"><b>1</b>Dane kontaktowe i adres</h2>
+          <div class="grid-2">
+            <div class="field"><label for="fn">Imię</label><input id="fn" required autocomplete="given-name"><span class="err">Podaj imię.</span></div>
+            <div class="field"><label for="ln">Nazwisko</label><input id="ln" required autocomplete="family-name"><span class="err">Podaj nazwisko.</span></div>
+            <div class="field"><label for="em">E-mail</label><input id="em" type="email" required autocomplete="email"><span class="err">Podaj poprawny adres e-mail.</span></div>
+            <div class="field"><label for="ph">Telefon</label><input id="ph" type="tel" required autocomplete="tel" pattern="[0-9+ \-]{9,}"><span class="err">Podaj numer telefonu.</span></div>
+          </div>
+          <div class="field"><label for="st">Ulica i numer</label><input id="st" required autocomplete="street-address"><span class="err">Podaj adres.</span></div>
+          <div class="grid-2">
+            <div class="field"><label for="zip">Kod pocztowy</label><input id="zip" required autocomplete="postal-code" pattern="[0-9]{2}-[0-9]{3}" placeholder="00-000"><span class="err">Format: 00-000.</span></div>
+            <div class="field"><label for="city">Miejscowość</label><input id="city" required autocomplete="address-level2"><span class="err">Podaj miejscowość.</span></div>
+          </div>
+        </section>
+
+        <section class="step" aria-labelledby="s2">
+          <h2 id="s2"><b>2</b>Dostawa</h2>
+          <label class="choice"><input type="radio" name="ship" value="home" checked><span><b>Wysyłka na adres</b><small>Darmowa dostawa od 190 zł. Poniżej tej kwoty koszt potwierdzimy po złożeniu zamówienia.</small></span></label>
+          <label class="choice"><input type="radio" name="ship" value="pickup"><span><b>Odbiór w sklepie stacjonarnym (Wrocław)</b><small>Możliwość odbioru oraz płatności na miejscu.</small></span></label>
+        </section>
+
+        <section class="step" aria-labelledby="s3">
+          <h2 id="s3"><b>3</b>Płatność</h2>
+          <label class="choice"><input type="radio" name="pay" checked><span><b>PayU</b><small>Szybka płatność online.</small></span></label>
+          <label class="choice"><input type="radio" name="pay"><span><b>Karta Visa / Mastercard</b><small>Płatność kartą online.</small></span></label>
+          <label class="choice"><input type="radio" name="pay"><span><b>Płatność w sklepie stacjonarnym</b><small>Dostępna przy odbiorze osobistym.</small></span></label>
+        </section>
+
+        <label class="check"><input type="checkbox" id="terms" required><span>Akceptuję regulamin sklepu i politykę prywatności.</span></label>
+        <p id="terms-err" hidden style="color:var(--red-dark);margin:-8px 0 16px;font-size:.9rem">Zaznacz zgodę, aby złożyć zamówienie.</p>
+        <button type="submit" class="btn red lg block">Złóż zamówienie</button>
+      </form>
+
+      <aside class="summary" id="co-side" aria-label="Podsumowanie zamówienia">
+        <h2>Twoje zamówienie</h2>
+        <div id="mini"></div>
+        <div class="sum-row" style="border-top:1px solid var(--rose);margin-top:8px"><span>Suma częściowa</span><span id="c-sub"></span></div>
+        <div class="sum-row"><span>Dostawa</span><span id="c-ship"></span></div>
+        <p class="sum-note" id="c-note"></p>
+        <div class="sum-row total"><span>Razem</span><span id="c-total"></span></div>
+        <div class="pay-badges"><span>PayU</span><span>Visa</span><span>Mastercard</span></div>
+      </aside>
+    </div>
+
+    <div class="thanks" id="thanks" tabindex="-1" hidden>
+      <h2>Dziękujemy za zamówienie!</h2>
+      <p class="lead" style="margin-inline:auto">To tylko podgląd projektu – zamówienie nie zostało nigdzie wysłane.</p>
+      <a class="btn" href="index.html">Wróć na stronę główną</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="flogo" src="assets/logo/logo-refresh-light.svg" alt="e-moni.eu – bielizna dla Ciebie" width="195" height="52">
+        <p>Modna, zmysłowa i wygodna bielizna damska. Sklep internetowy i stacjonarny we Wrocławiu.</p>
+        <div class="pay" aria-label="Metody płatności"><span>PayU</span><span>Visa</span><span>Mastercard</span></div>
+      </div>
+      <div>
+        <h2>Sklep</h2>
+        <ul><li><a href="category.html">Biustonosze</a></li><li><a href="index.html#kolekcje">Kolekcje</a></li><li><a href="cart.html">Koszyk</a></li><li><a href="checkout.html">Zamówienie</a></li></ul>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <ul><li><a href="tel:+48713670802">+48 71 367 08 02</a></li><li><a href="mailto:biuro@e-moni.eu">biuro@e-moni.eu</a></li><li><a href="contact.html">Dojazd i formularz</a></li></ul>
+      </div>
+      <div>
+        <h2>Obserwuj nas</h2>
+        <ul><li><a href="https://www.facebook.com/BieliznaMoni/" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/moni_sklep_z_bielizna/" rel="noopener">Instagram</a></li><li><a href="logos.html">Identyfikacja – logo</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bot"><span>© MONI · e-moni.eu</span><span>Podgląd projektu strony – dane nie są wysyłane.</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
