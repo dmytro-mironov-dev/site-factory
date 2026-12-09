@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" role="img" aria-label="Hotel Monopol Wrocław – concept 2">
+<rect width="480" height="130" rx="6" fill="#c26108"/>
+<circle cx="65" cy="65" r="42" fill="#14161a"/>
+<circle cx="65" cy="65" r="36" fill="none" stroke="#d9a441" stroke-width="1.2"/>
+<text x="65" y="80" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="46" font-weight="700" fill="#ffffff">M</text>
+<text x="132" y="62" font-family="'Open Sans',Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#ffffff">MONOPOL</text>
+<text x="133" y="92" font-family="'Open Sans',Arial,sans-serif" font-size="13" letter-spacing="5" fill="#14161a" font-weight="600">HOTEL · WROCŁAW</text>
+</svg>

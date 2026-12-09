@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" role="img" aria-label="Hotel Monopol Wrocław">
+<rect width="420" height="130" rx="6" fill="#14161a"/>
+<rect x="6" y="6" width="408" height="118" rx="3" fill="none" stroke="#d9a441" stroke-opacity=".45"/>
+<text x="210" y="37" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="17" letter-spacing="7" fill="#d9a441">HOTEL</text>
+<text x="210" y="80" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="46" font-weight="600" letter-spacing="5" fill="#ffffff">MONOPOL</text>
+<path d="M85 104h58M277 104h58" stroke="#c26108" stroke-width="1.5"/>
+<text x="210" y="109" text-anchor="middle" font-family="'Open Sans',Arial,sans-serif" font-size="13" letter-spacing="5" fill="#e9e9ea">WROCŁAW</text>
+</svg>

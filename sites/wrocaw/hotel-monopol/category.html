@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hotele i restauracje Grupy LHR – Hotel Monopol Wrocław</title>
+<meta name="description" content="Hotele i restauracje: Hotel Monopol Wrocław, Warszawa, Katowice, Kraków.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="topbar">Do 30% zniżki na pobyty do 31.03.2027* w hotelach Grupy LHR · <a href="https://widget.thefork.com/ec6e0cb5-0732-4a5e-8112-7c13f60e1e56" target="_blank" rel="noopener">Zarezerwuj online</a></div>
+<header class="site-header">
+<div class="wrap hrow">
+<a class="logo" href="index.html" aria-label="Hotel Monopol Wrocław – strona główna"><img src="assets/logo/logo-refresh.svg" width="196" height="60" alt="Hotel Monopol Wrocław"></a>
+<nav aria-label="Główna"><ul class="nav">
+<li><a href="index.html">Hotel</a></li>
+<li><a href="category.html">Hotele i restauracje</a></li>
+<li><a href="index.html#wellness">Wellness i SPA</a></li>
+<li><a href="index.html#konferencje">Konferencje</a></li>
+<li><a href="contact.html">Kontakt</a></li>
+</ul></nav>
+<div class="hact">
+<a class="phone" href="tel:+48717723777">+48 71 77 23 777</a>
+<button class="icon-btn search-btn" type="button" aria-label="Szukaj" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+<a class="icon-btn" href="cart.html" aria-label="Koszyk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-count" aria-hidden="true">0</span></a>
+<a class="btn hbook" href="https://widget.thefork.com/ec6e0cb5-0732-4a5e-8112-7c13f60e1e56" target="_blank" rel="noopener">Zarezerwuj</a>
+<button class="icon-btn burger" type="button" aria-label="Otwórz menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<div class="search-bar"><div class="wrap"><form role="search"><label class="skip" for="sq">Szukaj</label><input id="sq" type="search" placeholder="Szukaj hotelu lub restauracji"><button class="btn" type="submit">Szukaj</button></form></div></div>
+</header>
+
+<main id="main">
+<section class="page-hero"><div class="wrap">
+<nav class="crumbs" aria-label="Okruszki"><ol><li><a href="index.html">Strona główna</a></li><li aria-current="page">Hotele i restauracje</li></ol></nav>
+<h1>Hotele i restauracje</h1>
+<p>Hotel Monopol Wrocław oraz hotele i restauracje Grupy LHR – w Warszawie, Katowicach i Krakowie. Rezerwacja online, do 30% zniżki na pobyty do 31.03.2027*.</p>
+</div></section>
+
+<section class="sec" style="padding-top:var(--s6)">
+<div class="wrap">
+<div class="chips" role="group" aria-label="Rodzaj">
+<button type="button" class="chip" data-type="all" aria-pressed="true">Wszystko</button>
+<button type="button" class="chip" data-type="hotel" aria-pressed="false">Hotele</button>
+<button type="button" class="chip" data-type="restauracja" aria-pressed="false">Restauracje</button>
+</div>
+<div class="cat-layout">
+<aside class="filters" id="filters" aria-label="Filtry">
+<div class="fhead"><h2>Filtry</h2><button type="button" class="btn ghost fclose">Zamknij</button></div>
+<details class="fgroup" open><summary>Rodzaj</summary>
+<label class="opt"><input type="radio" name="type" value="all" checked> Wszystko</label>
+<label class="opt"><input type="radio" name="type" value="hotel"> Hotele</label>
+<label class="opt"><input type="radio" name="type" value="restauracja"> Restauracje</label>
+</details>
+<details class="fgroup" open><summary>Miasto</summary>
+<label class="opt"><input type="checkbox" name="city" value="Wrocław"> Wrocław</label>
+<label class="opt"><input type="checkbox" name="city" value="Warszawa"> Warszawa</label>
+<label class="opt"><input type="checkbox" name="city" value="Katowice"> Katowice</label>
+<label class="opt"><input type="checkbox" name="city" value="Kraków"> Kraków</label>
+</details>
+<button type="button" class="btn ghost block fclear" style="margin-top:12px">Wyczyść filtry</button>
+<div class="ffoot"><button type="button" class="btn ghost fclear">Wyczyść</button><button type="button" class="btn fshow">Pokaż wyniki</button></div>
+</aside>
+<div>
+<div class="toolbar">
+<button type="button" class="btn ghost fbtn">Filtry (<span>0</span>)</button>
+<p class="count" aria-live="polite" style="margin:0"></p>
+<div class="field" style="flex-direction:row;align-items:center;gap:8px"><label for="sort-m" style="font-size:.85rem;text-transform:none;letter-spacing:0">Sortuj:</label><select id="sort-m" class="sort"><option value="def">Polecane</option><option value="az">Nazwa A–Z</option><option value="za">Nazwa Z–A</option></select></div>
+</div>
+<div class="grid three" id="grid">
+<article class="card" data-type="hotel" data-city="Wrocław" data-name="Hotel Monopol Wrocław"><div class="ph"><span class="tag">Hotel</span><img src="assets/img/cbcca1aa6682-800.webp" width="800" height="1000" alt="Hol hotelu ze skórzaną sofą chesterfield i marmurową podłogą" loading="lazy"><img src="assets/img/788d5d8fbf5a-800.webp" width="800" height="1000" alt="" loading="lazy"></div><div class="body"><h3><a href="product.html?p=monopol-wroclaw">Hotel Monopol Wrocław</a></h3><span class="meta">Wrocław</span><span class="price">Cena w systemie rezerwacji</span></div></article>
+<article class="card" data-type="hotel" data-city="Warszawa" data-name="Hotel Warszawa"><div class="ph"><span class="tag">Hotel</span><img src="assets/img/329ef82ee6c8-800.webp" width="800" height="1000" alt="Nowoczesny salon w stonowanych kolorach z czarną sofą" loading="lazy"></div><div class="body"><h3><a href="product.html?p=warszawa">Hotel Warszawa</a></h3><span class="meta">Warszawa</span><span class="price">Cena w systemie rezerwacji</span></div></article>
+<article class="card" data-type="hotel" data-city="Katowice" data-name="Hotel Monopol Katowice"><div class="ph"><span class="tag">Hotel</span><img src="assets/img/97a448b34e4b-800.webp" width="800" height="1000" alt="Przytulny pokój z drewnianym łóżkiem i wzorzystym dywanem" loading="lazy"></div><div class="body"><h3><a href="product.html?p=monopol-katowice">Hotel Monopol Katowice</a></h3><span class="meta">Katowice</span><span class="price">Cena w systemie rezerwacji</span></div></article>
+<article class="card" data-type="hotel" data-city="Kraków" data-name="Hotel Copernicus Kraków"><div class="ph"><span class="tag">Hotel</span><img src="assets/img/094aae94d2a6-800.webp" width="800" height="1000" alt="Wnętrze z polichromiami na ścianach i skórzanymi fotelami" loading="lazy"></div><div class="body"><h3><a href="product.html?p=copernicus-krakow">Hotel Copernicus Kraków</a></h3><span class="meta">Kraków</span><span class="price">Cena w systemie rezerwacji</span></div></article>
+<article class="card" data-type="hotel" data-city="Kraków" data-name="Hotel Pod Różą Kraków"><div class="ph"><span class="tag">Hotel</span><img src="assets/img/06c030a39bc8-800.webp" width="800" height="1000" alt="Klasyczna sypialnia z dużym drewnianym łóżkiem" loading="lazy"></div><div class="body"><h3><a href="product.html?p=pod-roza-krakow">Hotel Pod Różą Kraków</a></h3><span class="meta">Kraków</span><span class="price">Cena w systemie rezerwacji</span></div></article>
+<article class="card" data-type="hotel" data-city="Kraków" data-name="Hotel Stary Kraków"><div class="ph"><span class="tag">Hotel</span><img src="assets/img/27eb1a059c16-800.webp" width="800" height="1000" alt="Bogato zdobiona sypialnia z malowanymi ścianami" loading="lazy"></div><div class="body"><h3><a href="product.html?p=stary-krakow">Hotel Stary Kraków</a></h3><span class="meta">Kraków</span><span class="price">Cena w systemie rezerwacji</span></div></article>
+<article class="card" data-type="restauracja" data-city="Wrocław" data-name="Restauracja Monopol Wrocław"><div class="ph"><span class="tag">Restauracja</span><img src="assets/img/d5d1724ca7d4-800.webp" width="800" height="1000" alt="Wnętrze restauracji z łukowymi oknami" loading="lazy"><img src="assets/img/fd685e5a4dd3-800.webp" width="800" height="1000" alt="" loading="lazy"></div><div class="body"><h3><a href="product.html?p=restauracja-monopol">Restauracja Monopol Wrocław</a></h3><span class="meta">Wrocław</span><span class="price">Rezerwacja stolika online</span></div></article>
+<article class="card" data-type="restauracja" data-city="Warszawa" data-name="Restauracja Acquario"><div class="ph"><span class="tag">Restauracja</span><img src="assets/img/d7e85cd63767-800.webp" width="800" height="1000" alt="Jasne wnętrze restauracji z dużymi oknami" loading="lazy"><img src="assets/img/612280537107-800.webp" width="800" height="1000" alt="" loading="lazy"></div><div class="body"><h3><a href="product.html?p=acquario">Restauracja Acquario</a></h3><span class="meta">Warszawa</span><span class="price">Rezerwacja stolika online</span></div></article>
+</div>
+<div class="empty" id="empty"><h2>Brak wyników</h2><p>Zmień lub wyczyść filtry.</p><button type="button" class="btn">Wyczyść filtry</button></div>
+<div class="pager"><p>Wyświetlono całą ofertę.</p><a class="btn ghost" href="https://widget.thefork.com/ec6e0cb5-0732-4a5e-8112-7c13f60e1e56" target="_blank" rel="noopener">Zarezerwuj online</a></div>
+<p class="note" style="margin-top:24px">*Do 30% zniżki na pobyty do 31.03.2027 w hotelach Grupy LHR – warunki w systemie rezerwacji.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="fcols">
+<div><a class="logo" href="index.html" aria-label="Hotel Monopol Wrocław"><img src="assets/logo/logo-refresh.svg" width="213" height="64" alt="Hotel Monopol Wrocław" loading="lazy"></a><p>5-gwiazdkowy hotel w centrum Wrocławia, część Grupy LHR.</p></div>
+<div><h2>Nawigacja</h2><ul><li><a href="index.html">Hotel</a></li><li><a href="category.html">Hotele i restauracje</a></li><li><a href="product.html">Rezerwacja</a></li><li><a href="contact.html">Kontakt</a></li><li><a href="logos.html">Logo – propozycje</a></li></ul></div>
+<div><h2>Rezerwacja</h2><ul><li><a href="cart.html">Koszyk</a></li><li><a href="checkout.html">Zamówienie</a></li><li><a href="https://widget.thefork.com/ec6e0cb5-0732-4a5e-8112-7c13f60e1e56" target="_blank" rel="noopener">Zarezerwuj online</a></li><li>Płatność: Visa / Mastercard</li></ul></div>
+<div><h2>Kontakt</h2><ul><li>Heleny Modrzejewskiej 2<br>50-071 Wrocław</li><li><a href="tel:+48717723777">+48 71 77 23 777</a></li><li><a href="mailto:event@hotel.com.pl">event@hotel.com.pl</a></li><li><a href="https://www.facebook.com/HotelMonopolWroclaw/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/hotel_monopol_wroclaw/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+</div>
+<div class="fbot"><span>© Hotel Monopol Wrocław</span><span>Podgląd redesignu – prywatna wersja demonstracyjna</span></div>
+</div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
