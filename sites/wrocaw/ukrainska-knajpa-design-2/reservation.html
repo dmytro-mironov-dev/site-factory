@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rezerwacja stolika | Ukraińska Knajpa Wrocław</title>
+<meta name="description" content="Zarezerwuj stolik w Ukraińskiej Knajpie we Wrocławiu: zadzwoń pod +48 660 003 265. W weekendy rezerwacje mogą nie być przyjmowane.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&amp;family=Onest:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="index.html" aria-label="Ukraińska Knajpa, strona główna"><img src="assets/logo/logo-refresh.svg" alt="Ukraińska Knajpa" width="228" height="38"></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Nawigacja</button>
+    <nav id="nav" class="nav" aria-label="Główna">
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Rezerwacja</a>
+      <a href="contact.html">Kontakt</a>
+      <a class="nav-s" href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a>
+      <a class="nav-s" href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a>
+    </nav>
+    <a class="btn btn-cherry hdr-cta" href="reservation.html">Zarezerwuj</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="plane p-blue" aria-labelledby="h-rez">
+  <div class="wrap">
+    <svg class="moon-top" viewBox="0 79 1000 481" aria-hidden="true" focusable="false">
+      <defs>
+        <path id="rcrimp" d="M60,560 A54,54 0 0 1 72.79,454.7 A54,54 0 0 1 110.4,355.52 A54,54 0 0 1 170.66,268.22 A54,54 0 0 1 250.05,197.88 A54,54 0 0 1 343.97,148.59 A54,54 0 0 1 446.96,123.21 A54,54 0 0 1 553.04,123.21 A54,54 0 0 1 656.03,148.59 A54,54 0 0 1 749.95,197.88 A54,54 0 0 1 829.34,268.22 A54,54 0 0 1 889.6,355.52 A54,54 0 0 1 927.21,454.7 A54,54 0 0 1 940,560 Z"/>
+        <mask id="rm" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="560"><rect width="1000" height="560" fill="#fff"/><polygon points="770,560 1233,373 1233,-58 1098,-58" fill="#000"/></mask>
+        <clipPath id="rc"><polygon points="770,560 1233,373 1233,-58 1098,-58"/></clipPath>
+      </defs>
+      <g mask="url(#rm)"><use href="#rcrimp" fill="#f4ead3"/><use href="#rcrimp" fill="none" stroke="#e2d3b2" stroke-width="5" transform="translate(500 560) scale(.94) translate(-500 -560)"/></g>
+      <g clip-path="url(#rc)">
+        <path d="M60,560 A440,440 0 0 1 940,560Z" fill="#c4142f"/><path d="M100,560 A400,400 0 0 1 900,560Z" fill="#5cbf3a"/><path d="M140,560 A360,360 0 0 1 860,560Z" fill="#f2c12e"/><path d="M180,560 A320,320 0 0 1 820,560Z" fill="#8a5a2b"/><path d="M220,560 A280,280 0 0 1 780,560Z" fill="#1a1590"/>
+      </g>
+    </svg>
+    <h1 id="h-rez" style="font-size:clamp(56px,12vw,200px);line-height:1;padding:.08em 0 .1em">Rezerwacja</h1>
+    <p class="lede">Stolik rezerwujemy telefonicznie. Zadzwoń, powiemy, co jest wolne.</p>
+    <p><a class="btn btn-cherry pill-call" style="display:inline-flex" href="tel:+48660003265"><small>Zadzwoń i zarezerwuj stolik</small><strong>+48 660 003 265</strong></a></p>
+    <p class="note" style="margin-top:20px">W weekendy rezerwacje mogą nie być przyjmowane. Zadzwoń, a sprawdzimy. Formularz poniżej to podgląd: niczego nie wysyła i nie potwierdza stolika.</p>
+  </div>
+</section>
+
+<section class="plane p-dough" id="formularz" aria-labelledby="h-widget">
+  <div class="wrap">
+    <span class="tag-demo">Podgląd, nic nie jest wysyłane</span>
+    <h2 id="h-widget" style="font-size:clamp(36px,5vw,72px);padding:.08em 0 .2em">Wybierz dzień, osoby i godzinę</h2>
+    <noscript><p class="warn">Ten podgląd wymaga JavaScriptu. Zadzwoń: <a href="tel:+48660003265">+48 660 003 265</a>.</p></noscript>
+
+    <div id="book-wrap">
+      <!-- demo widget: connect to a booking system -->
+      <form id="book" class="book" action="#" novalidate>
+        <div>
+          <fieldset>
+            <legend>Dzień</legend>
+            <div id="dates" class="dates" role="radiogroup" aria-label="Wybierz dzień, najbliższe 14 dni"></div>
+            <p id="weekend" class="warn" hidden>W weekendy rezerwacje mogą nie być przyjmowane. Zadzwoń: <a href="tel:+48660003265">+48 660 003 265</a>, a sprawdzimy.</p>
+          </fieldset>
+          <fieldset>
+            <legend>Liczba osób</legend>
+            <div class="stepper">
+              <button type="button" id="minus" aria-label="Mniej osób">−</button>
+              <output id="size" for="minus plus" aria-live="polite">2</output>
+              <button type="button" id="plus" aria-label="Więcej osób">+</button>
+            </div>
+            <p class="hint">Od 1 do 12 osób. Większa grupa? Zadzwoń: <a href="tel:+48660003265">+48 660 003 265</a>.</p>
+            <p id="bigparty" class="warn" hidden>Przy większej grupie najlepiej od razu zadzwonić.</p>
+          </fieldset>
+          <fieldset>
+            <legend>Godzina</legend>
+            <div id="times" class="chips" role="group" aria-label="Dostępne godziny"></div>
+            <p class="hint">Godziny są orientacyjne i wynikają z godzin otwarcia.</p>
+          </fieldset>
+          <fieldset>
+            <legend>Twoje dane</legend>
+            <label class="field"><span>Imię i nazwisko</span><input id="name" name="name" type="text" autocomplete="name" required></label>
+            <label class="field"><span>Telefon</span><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+            <label class="field"><span>E-mail (opcjonalnie)</span><input id="email" name="email" type="email" autocomplete="email"></label>
+            <label class="field"><span>Uwagi: alergie, okazja (opcjonalnie)</span><textarea id="note" name="note"></textarea></label>
+            <div class="chips" role="group" aria-label="Okazja">
+              <button type="button" class="chip" data-note="urodziny" aria-pressed="false">Urodziny</button>
+              <button type="button" class="chip" data-note="rocznica" aria-pressed="false">Rocznica</button>
+              <button type="button" class="chip" data-note="spotkanie firmowe" aria-pressed="false">Spotkanie firmowe</button>
+            </div>
+          </fieldset>
+        </div>
+        <aside class="summary" aria-label="Podsumowanie zgłoszenia">
+          <h2>Twoje zgłoszenie</h2>
+          <dl>
+            <div><dt>Dzień</dt><dd id="s-date">wybierz dzień</dd></div>
+            <div><dt>Osoby</dt><dd id="s-size">2 osoby</dd></div>
+            <div><dt>Godzina</dt><dd id="s-time">wybierz godzinę</dd></div>
+          </dl>
+          <p class="err" id="err" role="alert" style="color:var(--yellow)"></p>
+          <button class="btn btn-dough" type="submit">Wyślij zgłoszenie (podgląd)</button>
+          <a class="btn btn-line" style="margin-top:10px;width:100%" href="tel:+48660003265">Zadzwoń: +48 660 003 265</a>
+          <p class="hint" style="margin-top:16px">Stolik potwierdzamy telefonicznie. Ten podgląd niczego nie wysyła.</p>
+        </aside>
+      </form>
+    </div>
+
+    <div id="success" class="success" hidden>
+      <h2>Dziękujemy, <span id="ok-name"></span>!</h2>
+      <p class="lede" id="ok-sum"></p>
+      <p class="note">To tylko podgląd formularza: nic nie zostało wysłane, a stolik nie jest zarezerwowany. Żeby go zarezerwować, zadzwoń. W weekendy rezerwacje mogą nie być przyjmowane.</p>
+      <div class="row">
+        <a class="btn btn-ink" href="tel:+48660003265">Zadzwoń: +48 660 003 265</a>
+        <button class="btn btn-line" type="button" id="again">Wypełnij jeszcze raz</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plane p-yellow" aria-labelledby="h-grupy">
+  <div class="wrap cols">
+    <div>
+      <h2 id="h-grupy" style="font-size:clamp(34px,4.4vw,64px);padding:.08em 0 .14em">Wesela, urodziny, imprezy firmowe</h2>
+      <p class="note">Tworzymy niezapomniane chwile. Od wesel po urodziny, od imprez firmowych po specjalne okazje: nasz zespół zadba o każdy szczegół. Szczegóły ustalimy przez telefon.</p>
+    </div>
+    <div>
+      <p class="note"><b>Nie masz czasu usiąść?</b> Zamów dostawę:</p>
+      <div class="row">
+        <a class="btn btn-ink" href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a>
+        <a class="btn btn-ink" href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a>
+        <a class="btn btn-line" href="contact.html">Godziny i adres</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div>
+      <img class="fl" src="assets/logo/logo-refresh-light.svg" alt="Ukraińska Knajpa" width="240" height="40">
+      <address>ul. Kotlarska 40<br>50-116 Wrocław</address>
+      <p><a class="tel" href="tel:+48660003265">+48 660 003 265</a></p>
+      <p>Telefon także do rezerwacji stolika.</p>
+    </div>
+    <div>
+      <h2>Godziny otwarcia</h2>
+      <dl class="hours">
+        <div data-days="1,2,3,4"><dt>pon–czw</dt><dd>12:00–22:00</dd></div>
+        <div data-days="5,6"><dt>pt–sob</dt><dd>12:00–23:00</dd></div>
+        <div data-days="0"><dt>niedz</dt><dd>12:00–23:00</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2>Na skróty</h2>
+      <ul>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="reservation.html">Rezerwacja</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+        <li><a href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a></li>
+        <li><a href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100070244274323" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/ukrainska_knajpa" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ftr-end"><span>Ukraińska Knajpa, Wrocław. Podgląd projektu strony.</span><img src="assets/logo/moon.svg" alt="" width="72" height="34"></div>
+</footer>
+
+<div class="mbar"><a class="btn btn-cherry" href="reservation.html">Zarezerwuj</a><a class="btn btn-ink" href="tel:+48660003265">Zadzwoń</a></div>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

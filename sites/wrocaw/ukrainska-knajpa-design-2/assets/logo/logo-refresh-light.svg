@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 100" role="img" aria-label="Ukraińska Knajpa">
+  <g transform="translate(6 24) scale(0.09)">
+    <path fill="#f4ead3" d="M60,560 A54,54 0 0 1 72.79,454.7 A54,54 0 0 1 110.4,355.52 A54,54 0 0 1 170.66,268.22 A54,54 0 0 1 250.05,197.88 A54,54 0 0 1 343.97,148.59 A54,54 0 0 1 446.96,123.21 A54,54 0 0 1 553.04,123.21 A54,54 0 0 1 656.03,148.59 A54,54 0 0 1 749.95,197.88 A54,54 0 0 1 829.34,268.22 A54,54 0 0 1 889.6,355.52 A54,54 0 0 1 927.21,454.7 A54,54 0 0 1 940,560 Z"/>
+    <path fill="#c4142f" d="M770,560 L884,345 A440,440 0 0 1 935,493 Z"/>
+  </g>
+  <text x="108" y="66" font-family="Gabarito, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="40" fill="#f4ead3">Ukraińska Knajpa</text>
+</svg>
