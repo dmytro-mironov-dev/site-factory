@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rezerwacja stolika: Ukraińska Knajpa, Wrocław</title>
+<meta name="description" content="Zarezerwuj stolik w Ukraińskiej Knajpie telefonicznie: +48 660 003 265. W weekendy prosimy o telefon.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f4f2ed">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&amp;family=Martian+Mono:wdth,wght@87,400&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<noscript><style>.nav{display:flex!important;position:static!important}.nav-toggle{display:none!important}</style></noscript></head><body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="site-header"><a class="logo" href="index.html" aria-label="Ukraińska Knajpa, strona główna"><img src="assets/logo/logo-refresh.svg" alt="Ukraińska Knajpa" width="177" height="30"></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu nawigacji">Menu</button>
+<nav id="nav" class="nav" aria-label="Główna nawigacja"><a class="nl" href="menu.html">Menu</a><a class="nl" href="reservation.html" aria-current="page">Rezerwacja</a><a class="nl" href="contact.html">Kontakt</a><a class="hphone" href="tel:+48660003265">+48 660 003 265</a><a class="btn-red" href="reservation.html">Zarezerwuj</a></nav></header>
+
+<main id="main">
+<div class="pagehead"><img class="name-s" src="assets/img/name-stitch.svg" alt="" width="330" height="142"><h1>Rezerwacja</h1><div class="stitch-rule"></div>
+<p class="lead">Najprościej zadzwonić: odbieramy w godzinach otwarcia.</p></div>
+<div class="res-grid">
+  <div>
+    <h2>Zadzwoń</h2>
+    <a class="bigphone" href="tel:+48660003265">+48 660 003 265</a>
+    <p style="margin-top:12px">Dotknij numeru, aby zadzwonić i zarezerwować stolik.</p>
+    <p class="note">W weekendy prosimy o telefon: nie zawsze możemy przyjąć rezerwację.</p>
+    <h2>Godziny otwarcia</h2>
+    <p class="mono today" data-today style="margin:0 0 8px">Pon–Czw 12:00–22:00, Pt–Niedz 12:00–23:00</p>
+    <table class="hours"><caption class="sr">Godziny otwarcia</caption><tbody>
+      <tr data-days="1,2,3,4"><th scope="row">Pon–Czw</th><td>12:00–22:00</td></tr>
+      <tr data-days="5,6"><th scope="row">Pt–Sob</th><td>12:00–23:00</td></tr>
+      <tr data-days="0"><th scope="row">Niedziela</th><td>12:00–23:00</td></tr></tbody></table>
+  </div>
+  <div>
+    <h2>Okazje i&nbsp;imprezy</h2>
+    <p>Tworzymy niezapomniane chwile w&nbsp;Twoim życiu! Od wesel po urodziny, od imprez firmowych po specjalne okazje: zmieniamy marzenia w&nbsp;rzeczywistość. Nasz zespół profesjonalistów zadba o&nbsp;to, aby każdy szczegół był perfekcyjny, a&nbsp;każda chwila niezapomniana.</p>
+    <p><a class="tl" href="tel:+48660003265">Zadzwoń, porozmawiamy</a></p>
+    <h2>Gdzie nas znajdziesz</h2>
+    <address class="addr" style="margin-top:0"><span class="big">ul. Kotlarska 40<br>50-116 Wrocław</span></address>
+    <div class="links" style="margin-top:0"><a class="tl" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kotlarska+40%2C+50-116+Wroc%C5%82aw" target="_blank" rel="noopener">Wyznacz trasę</a><a class="tl" href="contact.html">Kontakt i mapa</a><a class="tl" href="menu.html">Menu</a></div>
+  </div>
+</div>
+
+<div class="panel"><div class="panel-in">
+<h2 id="w-title">Podgląd: zapytanie o stolik</h2>
+<span class="demo-tag">podgląd, nic nie jest wysyłane</span>
+<p class="lead">Tak może wyglądać rezerwacja online. To wersja pokazowa: stolik ustalamy telefonicznie, <a class="tl" href="tel:+48660003265">+48 660 003 265</a>.</p>
+<noscript><p class="note">Podgląd formularza wymaga JavaScriptu. Zadzwoń: +48 660 003 265.</p></noscript>
+<!-- demo widget: connect to a booking system -->
+<form id="book" action="#" aria-labelledby="w-title" novalidate>
+  <fieldset class="step"><legend>1. Dzień</legend><div class="strip" id="days"></div><p id="day-hint" class="hint" aria-live="polite"></p></fieldset>
+  <fieldset class="step"><legend>2. Liczba osób</legend>
+    <div class="stepper"><button type="button" id="minus" aria-label="Mniej osób">−</button><output id="size-out" aria-live="polite">1</output><button type="button" id="plus" aria-label="Więcej osób">+</button></div>
+    <input type="hidden" id="size-in" name="size" value="1"><p class="hint" id="size-hint">Większa grupa? Zadzwoń: +48 660 003 265.</p></fieldset>
+  <fieldset class="step"><legend>3. Godzina</legend><div class="chips" id="times"></div><p class="hint" id="time-hint"></p></fieldset>
+  <fieldset class="step"><legend>4. Twoje dane</legend><div class="f2">
+    <div class="field"><label for="nm">Imię i nazwisko</label><input id="nm" name="name" autocomplete="name" required></div>
+    <div class="field"><label for="ph">Telefon</label><input id="ph" name="phone" type="tel" autocomplete="tel" required></div>
+    <div class="field full"><label for="em">E-mail (opcjonalnie)</label><input id="em" name="email" type="email" autocomplete="email"></div>
+    <div class="field full"><label for="note">Uwagi: alergie, okazja</label><textarea id="note" name="note"></textarea></div></div>
+    <div class="chips" style="margin-top:12px" role="group" aria-label="Okazja">
+      <label><input type="checkbox" data-note value="urodziny"><span class="chip txt">urodziny</span></label>
+      <label><input type="checkbox" data-note value="rocznica"><span class="chip txt">rocznica</span></label>
+      <label><input type="checkbox" data-note value="spotkanie firmowe"><span class="chip txt">firmowe</span></label></div></fieldset>
+  <div class="summary" aria-live="polite"><h3>Twoje zapytanie</h3><dl id="sum"></dl></div>
+  <button class="btn-black" type="submit">Wyślij zapytanie (podgląd)</button>
+</form>
+<div class="done" id="done" hidden><h3>Dziękujemy!</h3><p>To podgląd, więc nic nie zostało wysłane. Zapisaliśmy tylko tyle: <span id="done-text"></span></p>
+<p>Aby naprawdę ustalić stolik, zadzwoń: <a class="tl" href="tel:+48660003265">+48 660 003 265</a>. W&nbsp;weekendy nie zawsze możemy przyjąć rezerwację.</p>
+<button type="button" class="btn-black" id="again">Zacznij od nowa</button></div>
+</div></div>
+</main>
+
+<footer class="site-footer"><div class="band" role="presentation"></div><div class="foot">
+<div><img src="assets/logo/logo-refresh.svg" alt="Ukraińska Knajpa" width="206" height="35" loading="lazy"><p>Kuchnia ukraińska w sercu Starego Miasta we Wrocławiu.</p></div>
+<div><h2>Adres</h2><address>ul. Kotlarska 40<br>50-116 Wrocław<br><a class="tl" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kotlarska+40%2C+50-116+Wroc%C5%82aw" target="_blank" rel="noopener">Wyznacz trasę</a></address></div>
+<div><h2>Telefon i godziny</h2><p><a class="tl m" href="tel:+48660003265">+48 660 003 265</a></p><p class="m">Pon–Czw 12:00–22:00<br>Pt–Niedz 12:00–23:00</p></div>
+<div><h2>Zamów i śledź</h2><ul><li><a class="tl" href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a></li><li><a class="tl" href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a></li><li><a class="tl" href="https://www.facebook.com/profile.php?id=100070244274323" target="_blank" rel="noopener">Facebook</a></li><li><a class="tl" href="https://www.instagram.com/ukrainska_knajpa" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+</div><div class="fringe" role="presentation"></div></footer>
+<nav class="mbar" aria-label="Szybkie akcje"><a href="reservation.html">Zarezerwuj</a><a href="tel:+48660003265">Zadzwoń</a></nav>
+<script src="assets/js/site.js" defer></script></body></html>
