@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt i godziny otwarcia – Ukraińska Knajpa Wrocław</title>
+<meta name="description" content="Ukraińska Knajpa, ul. Kotlarska 40, 50-116 Wrocław. Telefon +48 660 003 265. Otwarte codziennie od 12:00, pon–czw do 22:00, pt–nd do 23:00.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;900&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo/logo-refresh.svg" alt="Ukraińska Knajpa – strona główna" width="250" height="40"></a>
+    <nav id="nav" aria-label="Główna nawigacja">
+      <a href="index.html">Start</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservation.html">Rezerwacja</a>
+      <a href="contact.html" aria-current="page">Kontakt</a>
+      <a class="ext" href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a>
+      <a class="ext" href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Otwórz menu nawigacji"><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="phead" aria-labelledby="h1">
+    <div class="wrap">
+      <h1 id="h1">Kontakt</h1>
+      <p data-open>Pn–Cz 12:00–22:00, Pt–Nd 12:00–23:00</p>
+    </div>
+  </section>
+
+  <section class="contact" aria-label="Dane kontaktowe">
+    <div class="wrap">
+      <div>
+        <a class="tel" href="tel:+48660003265">+48 660 003 265</a>
+        <p>Pod tym numerem zarezerwujesz stolik. W weekendy rezerwacje mogą nie być przyjmowane, dlatego zadzwoń i&nbsp;zapytaj.</p>
+        <h2>Adres</h2>
+        <address style="font-style:normal;font-size:1.2rem;font-weight:600">ul. Kotlarska 40<br>50-116 Wrocław, Stare Miasto</address>
+        <div class="links-row">
+          <a class="btn btn-red" href="reservation.html">Zarezerwuj stolik</a>
+          <a class="btn" href="https://www.openstreetmap.org/search?query=Kotlarska%2040%2C%20Wroc%C5%82aw" target="_blank" rel="noopener">Wyznacz trasę</a>
+        </div>
+        <h2>Godziny otwarcia</h2>
+        <table class="hours">
+          <caption class="sr">Godziny otwarcia</caption>
+          <tbody>
+            <tr data-day="1"><th scope="row">Poniedziałek</th><td>12:00–22:00</td></tr>
+            <tr data-day="2"><th scope="row">Wtorek</th><td>12:00–22:00</td></tr>
+            <tr data-day="3"><th scope="row">Środa</th><td>12:00–22:00</td></tr>
+            <tr data-day="4"><th scope="row">Czwartek</th><td>12:00–22:00</td></tr>
+            <tr data-day="5"><th scope="row">Piątek</th><td>12:00–23:00</td></tr>
+            <tr data-day="6"><th scope="row">Sobota</th><td>12:00–23:00</td></tr>
+            <tr data-day="0"><th scope="row">Niedziela</th><td>12:00–23:00</td></tr>
+          </tbody>
+        </table>
+        <h2>Dowóz</h2>
+        <p>Zamów do domu przez <a href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a> lub <a href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a>.</p>
+      </div>
+      <div>
+        <div class="map">
+          <iframe title="Mapa: okolice ul. Kotlarskiej 40 we Wrocławiu" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=17.0150%2C51.1030%2C17.0450%2C51.1150&amp;layer=mapnik"></iframe>
+        </div>
+        <!-- demo form: nothing is sent -->
+        <form class="cform" id="cform" action="#">
+          <h2 style="font-size:2rem;margin:0 0 .8rem">Pytanie o przyjęcie lub imprezę</h2>
+          <p>Wesela, urodziny, imprezy firmowe: napisz, co planujesz. Jeśli sprawa pilna, zadzwoń.</p>
+          <div class="fields">
+            <div class="field"><label for="c-name">Imię</label><input id="c-name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="c-tel">Telefon</label><input id="c-tel" name="tel" type="tel" autocomplete="tel" required></div>
+            <div class="field full">
+              <label for="c-msg">Wiadomość</label>
+              <textarea id="c-msg" name="msg" required></textarea>
+              <div class="slots" role="group" aria-label="Rodzaj okazji">
+                <button type="button" class="chip topic">Wesele</button>
+                <button type="button" class="chip topic">Urodziny</button>
+                <button type="button" class="chip topic">Impreza firmowa</button>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-red" type="submit" style="margin-top:1rem">Wyślij (podgląd)</button>
+          <p class="ok" tabindex="-1" role="status">To podgląd formularza, nic nie zostało wysłane. Zadzwoń: <a href="tel:+48660003265">+48 660 003 265</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img class="flogo" src="assets/logo/logo-refresh.svg" alt="Ukraińska Knajpa" width="250" height="40" loading="lazy">
+        <p class="foot-phone"><a href="tel:+48660003265">+48 660 003 265</a></p>
+        <p>ul. Kotlarska 40, 50-116 Wrocław<br>Stare Miasto</p>
+      </div>
+      <div>
+        <h2>Otwarte</h2>
+        <dl><dt>Pn–Cz</dt><dd>12:00–22:00</dd><dt>Pt–Sob</dt><dd>12:00–23:00</dd><dt>Nd</dt><dd>12:00–23:00</dd></dl>
+      </div>
+      <div>
+        <h2>Na wynos</h2>
+        <ul>
+          <li><a href="https://wolt.com/pl/pol/wroclaw/restaurant/ukraiska-knajpa" target="_blank" rel="noopener">Wolt</a></li>
+          <li><a href="https://www.ubereats.com/pl/store/ukrainska-knajpa/aG-A6QtuVQ2qpJTOuykrVw" target="_blank" rel="noopener">Uber Eats</a></li>
+          <li><a href="menu.html#mrozone">Mrożone, cena za kg</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Strony</h2>
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="reservation.html">Rezerwacja</a></li>
+          <li><a href="contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">Ukraińska Knajpa, Wrocław. Podgląd nowego projektu strony.</p>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-red" href="reservation.html">Zarezerwuj</a><a class="btn btn-sun" href="tel:+48660003265">Zadzwoń</a></div>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

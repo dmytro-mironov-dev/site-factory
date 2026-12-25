@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" width="800" height="800">
+<defs>
+<path id="a" d="M1,-92 C17,-118 19,-168 3,-197 C-2,-199 -18,-166 -17,-126 C-16,-110 -8,-99 1,-92Z"/>
+<path id="b" d="M0,-86 C13,-106 15,-150 -1,-176 C-13,-148 -14,-106 0,-86Z"/>
+<path id="v" d="M1,-102 C2,-130 1,-160 2,-184" fill="none"/>
+<radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3b2314"/><stop offset=".7" stop-color="#2a190d"/><stop offset="1" stop-color="#5a3418"/></radialGradient>
+<pattern id="d" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="5.5" cy="5.5" r="1.7" fill="#d9a041" opacity=".42"/></pattern>
+<pattern id="e" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(-17)"><circle cx="8" cy="8" r="2.4" fill="#8a5a24" opacity=".5"/></pattern>
+</defs>
+<g fill="#e39a00" stroke="#b97500" stroke-width="1.2" stroke-linejoin="round">
+<use href="#b" transform="rotate(7.5)"/><use href="#b" transform="rotate(22.5) scale(1 .96)"/><use href="#b" transform="rotate(37.5)"/><use href="#b" transform="rotate(52.5) scale(1 1.04)"/><use href="#b" transform="rotate(67.5)"/><use href="#b" transform="rotate(82.5) scale(1 .95)"/><use href="#b" transform="rotate(97.5)"/><use href="#b" transform="rotate(112.5) scale(1 1.03)"/><use href="#b" transform="rotate(127.5)"/><use href="#b" transform="rotate(142.5) scale(1 .97)"/><use href="#b" transform="rotate(157.5)"/><use href="#b" transform="rotate(172.5) scale(1 1.05)"/><use href="#b" transform="rotate(187.5)"/><use href="#b" transform="rotate(202.5) scale(1 .96)"/><use href="#b" transform="rotate(217.5)"/><use href="#b" transform="rotate(232.5) scale(1 1.02)"/><use href="#b" transform="rotate(247.5)"/><use href="#b" transform="rotate(262.5) scale(1 .94)"/><use href="#b" transform="rotate(277.5)"/><use href="#b" transform="rotate(292.5) scale(1 1.04)"/><use href="#b" transform="rotate(307.5)"/><use href="#b" transform="rotate(322.5) scale(1 .97)"/><use href="#b" transform="rotate(337.5)"/><use href="#b" transform="rotate(352.5) scale(1 1.03)"/>
+</g>
+<g fill="#f7bd12" stroke="#c98200" stroke-width="1.3" stroke-linejoin="round">
+<use href="#a"/><use href="#a" transform="rotate(15) scale(1 .95)"/><use href="#a" transform="rotate(30) scale(1 1.02)"/><use href="#a" transform="rotate(45)"/><use href="#a" transform="rotate(60) scale(1 .93)"/><use href="#a" transform="rotate(75) scale(1 1.03)"/><use href="#a" transform="rotate(90)"/><use href="#a" transform="rotate(105) scale(1 .96)"/><use href="#a" transform="rotate(120) scale(1 1.04)"/><use href="#a" transform="rotate(135)"/><use href="#a" transform="rotate(150) scale(1 .94)"/><use href="#a" transform="rotate(165) scale(1 1.02)"/><use href="#a" transform="rotate(180)"/><use href="#a" transform="rotate(195) scale(1 .97)"/><use href="#a" transform="rotate(210) scale(1 1.05)"/><use href="#a" transform="rotate(225)"/><use href="#a" transform="rotate(240) scale(1 .95)"/><use href="#a" transform="rotate(255) scale(1 1.01)"/><use href="#a" transform="rotate(270)"/><use href="#a" transform="rotate(285) scale(1 .98)"/><use href="#a" transform="rotate(300) scale(1 1.04)"/><use href="#a" transform="rotate(315)"/><use href="#a" transform="rotate(330) scale(1 .94)"/><use href="#a" transform="rotate(345) scale(1 1.02)"/>
+</g>
+<g stroke="#c98200" stroke-width="1.4" opacity=".55" stroke-linecap="round">
+<use href="#v"/><use href="#v" transform="rotate(30)"/><use href="#v" transform="rotate(60)"/><use href="#v" transform="rotate(90)"/><use href="#v" transform="rotate(120)"/><use href="#v" transform="rotate(150)"/><use href="#v" transform="rotate(180)"/><use href="#v" transform="rotate(210)"/><use href="#v" transform="rotate(240)"/><use href="#v" transform="rotate(270)"/><use href="#v" transform="rotate(300)"/><use href="#v" transform="rotate(330)"/>
+</g>
+<circle r="108" fill="#8a4b12"/>
+<circle r="101" fill="url(#g)"/>
+<circle r="101" fill="url(#d)"/>
+<circle r="101" fill="url(#e)"/>
+<circle r="101" fill="none" stroke="#c98a2e" stroke-width="3" stroke-dasharray="2 5" opacity=".8"/>
+</svg>
